@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-neon-pink: #ff2a85;
+  --color-neon-cyan: #00f3ff;
+  --color-neon-purple: #b026ff;
+  --color-dark-bg: #09090b;
+  --color-dark-surface: #18181b;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: white;
+}
